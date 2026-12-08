@@ -1,0 +1,369 @@
+/* Mengatur ulang margin dan padding bawaan browser */
+* {
+    margin: 0; /* hilangkan margin bawaan */
+    padding: 0; /* hilangkan padding bawaan */
+    box-sizing: border-box; /* lebar elemen sudah termasuk padding */
+}
+
+/* Pengaturan dasar seluruh halaman */
+body {
+    font-family: "Poppins", Arial, sans-serif; /* font utama, cadangan Arial */
+    background: #f1f5f9; /* latar abu-abu sangat muda */
+    color: #1e293b; /* warna tulisan abu gelap */
+    line-height: 1.6; /* jarak antar baris */
+    font-size: 14px; /* ukuran tulisan dasar */
+}
+
+/* Pembungkus isi halaman agar rapi di tengah */
+.isi-halaman {
+    max-width: 1100px; /* lebar maksimal isi */
+    margin: 0 auto; /* posisikan di tengah */
+    padding: 0 20px; /* jarak kiri-kanan */
+}
+
+/* Header biru di atas halaman */
+.header {
+    background: #1e3a8a; /* biru navy */
+    color: white; /* tulisan putih */
+    padding: 32px 0; /* jarak atas-bawah */
+}
+
+/* Judul di header */
+.header h1 {
+    font-size: 26px; /* ukuran judul */
+    font-weight: 600; /* tebal sedang */
+}
+
+/* Deskripsi di header */
+.header p {
+    opacity: 0.85; /* sedikit transparan */
+    margin-top: 4px; /* jarak dari judul */
+}
+
+/* Isi utama halaman */
+main.isi-halaman {
+    padding-top: 24px; /* jarak atas */
+    padding-bottom: 24px; /* jarak bawah */
+}
+
+/* Kotak putih (card) untuk membungkus isi */
+.kartu {
+    background: white; /* latar putih */
+    border-radius: 12px; /* sudut halus */
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08); /* bayangan tipis */
+    padding: 20px; /* jarak dalam kotak */
+    margin-bottom: 20px; /* jarak antar kotak */
+}
+
+/* Judul di dalam kartu */
+.judul-kartu {
+    font-size: 16px; /* ukuran judul */
+    font-weight: 600; /* tebal sedang */
+    margin-bottom: 16px; /* jarak ke isi */
+    color: #1e3a8a; /* biru navy */
+}
+
+/* Kelompok empat kartu statistik */
+.kartu-statistik {
+    display: grid; /* susunan grid */
+    grid-template-columns: repeat(4, 1fr); /* 4 kolom sama lebar */
+    gap: 16px; /* jarak antar kartu */
+    margin-bottom: 20px; /* jarak ke bawah */
+}
+
+/* Kartu statistik tidak perlu margin bawah sendiri */
+.kartu-statistik .kartu {
+    margin-bottom: 0; /* margin diatur oleh grid */
+    border-left: 4px solid #1d4ed8; /* garis biru di kiri */
+}
+
+/* Judul kecil kartu statistik */
+.label-statistik {
+    color: #64748b; /* abu-abu */
+    font-size: 13px; /* ukuran kecil */
+}
+
+/* Angka besar kartu statistik */
+.angka-statistik {
+    font-size: 28px; /* ukuran besar */
+    font-weight: 600; /* tebal sedang */
+    color: #1e3a8a; /* biru navy */
+    line-height: 1.3; /* jarak baris rapat */
+}
+
+/* Keterangan kecil kartu statistik */
+.keterangan-statistik {
+    color: #94a3b8; /* abu muda */
+    font-size: 12px; /* ukuran kecil */
+}
+
+/* Form isian siswa */
+.form-siswa {
+    display: grid; /* susunan grid */
+    grid-template-columns: repeat(3, 1fr); /* 3 kolom untuk 3 nilai */
+    gap: 16px; /* jarak antar isian */
+}
+
+/* Kolom nama selebar penuh */
+.kolom-nama {
+    grid-column: 1 / -1; /* dari kolom pertama sampai terakhir */
+}
+
+/* Tulisan label isian */
+label {
+    display: block; /* satu baris sendiri */
+    font-weight: 500; /* tebal sedang */
+    margin-bottom: 4px; /* jarak ke kotak isian */
+}
+
+/* Kotak isian teks dan angka */
+input[type="text"],
+input[type="number"] {
+    width: 100%; /* selebar pembungkusnya */
+    padding: 10px 12px; /* jarak dalam kotak */
+    border: 1px solid #cbd5e1; /* garis abu */
+    border-radius: 8px; /* sudut halus */
+    font-family: inherit; /* ikut font halaman */
+    font-size: 14px; /* ukuran tulisan */
+}
+
+/* Kotak isian saat sedang diklik */
+input[type="text"]:focus,
+input[type="number"]:focus {
+    outline: none; /* hilangkan garis bawaan */
+    border-color: #1d4ed8; /* garis jadi biru */
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15); /* cahaya biru tipis */
+}
+
+/* Baris tombol */
+.baris-tombol {
+    grid-column: 1 / -1; /* selebar penuh di dalam grid */
+    display: flex; /* tombol berjajar */
+    gap: 8px; /* jarak antar tombol */
+    margin-top: 8px; /* jarak dari atas */
+}
+
+/* Gaya dasar semua tombol */
+.tombol {
+    display: inline-block; /* bisa diberi padding */
+    padding: 10px 18px; /* jarak dalam tombol */
+    border: none; /* tanpa garis */
+    border-radius: 8px; /* sudut halus */
+    color: white; /* tulisan putih */
+    font-family: inherit; /* ikut font halaman */
+    font-size: 14px; /* ukuran tulisan */
+    text-decoration: none; /* hilangkan garis bawah link */
+    cursor: pointer; /* kursor tangan */
+    transition: background 0.2s; /* perubahan warna halus */
+}
+
+/* Tombol biru */
+.tombol-biru {
+    background: #1d4ed8; /* biru */
+}
+
+/* Tombol biru saat disorot mouse */
+.tombol-biru:hover {
+    background: #1e3a8a; /* biru lebih gelap */
+}
+
+/* Tombol abu-abu */
+.tombol-abu {
+    background: #64748b; /* abu */
+}
+
+/* Tombol abu saat disorot mouse */
+.tombol-abu:hover {
+    background: #475569; /* abu lebih gelap */
+}
+
+/* Tombol merah */
+.tombol-merah {
+    background: #dc2626; /* merah */
+}
+
+/* Tombol merah saat disorot mouse */
+.tombol-merah:hover {
+    background: #b91c1c; /* merah lebih gelap */
+}
+
+/* Tombol ukuran kecil (untuk di tabel) */
+.tombol-kecil {
+    padding: 6px 12px; /* jarak dalam lebih kecil */
+    font-size: 12px; /* tulisan lebih kecil */
+}
+
+/* Kepala kartu tabel: judul dan pencarian */
+.kartu-kepala {
+    display: flex; /* judul dan pencarian sejajar */
+    justify-content: space-between; /* judul di kiri, pencarian di kanan */
+    align-items: center; /* sejajar vertikal */
+    flex-wrap: wrap; /* turun ke bawah jika sempit */
+    gap: 12px; /* jarak antar bagian */
+    margin-bottom: 16px; /* jarak ke tabel */
+}
+
+/* Judul di kepala kartu tidak perlu margin bawah */
+.kartu-kepala .judul-kartu {
+    margin-bottom: 0; /* margin diatur oleh kepala kartu */
+}
+
+/* Form pencarian */
+.form-cari {
+    display: flex; /* isian dan tombol sejajar */
+    gap: 8px; /* jarak antar bagian */
+    flex-wrap: wrap; /* turun jika sempit */
+}
+
+/* Pembungkus tabel supaya bisa digeser di layar kecil */
+.tabel-bungkus {
+    overflow-x: auto; /* geser ke samping jika terlalu lebar */
+}
+
+/* Tabel */
+table {
+    width: 100%; /* selebar kartu */
+    border-collapse: collapse; /* garis tabel menyatu */
+    min-width: 780px; /* lebar minimal agar tidak terlalu sempit */
+}
+
+/* Judul kolom tabel */
+th {
+    background: #1e40af; /* biru */
+    color: white; /* tulisan putih */
+    text-align: left; /* rata kiri */
+    padding: 12px; /* jarak dalam */
+    font-weight: 500; /* tebal sedang */
+    white-space: nowrap; /* tidak turun baris */
+}
+
+/* Sel isi tabel */
+td {
+    padding: 12px; /* jarak dalam */
+    border-bottom: 1px solid #e2e8f0; /* garis pemisah baris */
+}
+
+/* Baris tabel saat disorot mouse */
+tbody tr:hover {
+    background: #f8fafc; /* latar abu sangat muda */
+}
+
+/* Tulisan saat data kosong */
+.data-kosong {
+    text-align: center; /* rata tengah */
+    color: #64748b; /* abu */
+    padding: 24px; /* jarak dalam lebih besar */
+}
+
+/* Kelompok tombol aksi di tabel */
+.aksi {
+    display: flex; /* tombol berjajar */
+    gap: 6px; /* jarak antar tombol */
+}
+
+/* Badge status (dasar) */
+.badge {
+    display: inline-block; /* bisa diberi padding */
+    padding: 4px 12px; /* jarak dalam */
+    border-radius: 999px; /* bentuk kapsul */
+    font-size: 12px; /* ukuran kecil */
+    font-weight: 600; /* tebal */
+    white-space: nowrap; /* tidak turun baris */
+}
+
+/* Badge hijau untuk LULUS */
+.badge-hijau {
+    background: #dcfce7; /* latar hijau muda */
+    color: #166534; /* tulisan hijau tua */
+}
+
+/* Badge merah untuk TIDAK LULUS */
+.badge-merah {
+    background: #fee2e2; /* latar merah muda */
+    color: #991b1b; /* tulisan merah tua */
+}
+
+/* Kotak pesan (dasar) */
+.pesan {
+    padding: 12px 16px; /* jarak dalam */
+    border-radius: 8px; /* sudut halus */
+    margin-bottom: 20px; /* jarak ke bawah */
+}
+
+/* Pesan berhasil berwarna hijau */
+.pesan-berhasil {
+    background: #dcfce7; /* latar hijau muda */
+    color: #166534; /* tulisan hijau tua */
+    border: 1px solid #86efac; /* garis hijau */
+}
+
+/* Pesan gagal berwarna merah */
+.pesan-gagal {
+    background: #fee2e2; /* latar merah muda */
+    color: #991b1b; /* tulisan merah tua */
+    border: 1px solid #fca5a5; /* garis merah */
+}
+
+/* Daftar informasi di halaman detail */
+.detail-daftar {
+    display: grid; /* susunan grid */
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+    gap: 16px; /* jarak antar kotak */
+    margin-bottom: 20px; /* jarak ke tombol */
+}
+
+/* Satu kotak informasi detail */
+.detail-item {
+    background: #f8fafc; /* latar abu sangat muda */
+    border-radius: 8px; /* sudut halus */
+    padding: 14px 16px; /* jarak dalam */
+}
+
+/* Judul kecil di kotak detail */
+.detail-label {
+    color: #64748b; /* abu */
+    font-size: 12px; /* ukuran kecil */
+}
+
+/* Isi di kotak detail */
+.detail-nilai {
+    font-size: 17px; /* ukuran lebih besar */
+    font-weight: 600; /* tebal sedang */
+}
+
+/* Footer */
+.kaki {
+    text-align: center; /* rata tengah */
+    padding: 20px; /* jarak dalam */
+    color: #64748b; /* abu */
+    font-size: 13px; /* ukuran kecil */
+}
+
+/* Tampilan tablet (layar sampai 900px) */
+@media (max-width: 900px) {
+    .kartu-statistik {
+        grid-template-columns: repeat(2, 1fr); /* kartu statistik jadi 2 kolom */
+    }
+}
+
+/* Tampilan HP (layar sampai 600px) */
+@media (max-width: 600px) {
+    .kartu-statistik {
+        grid-template-columns: 1fr; /* kartu statistik jadi 1 kolom */
+    }
+    .form-siswa {
+        grid-template-columns: 1fr; /* form jadi 1 kolom */
+    }
+    .detail-daftar {
+        grid-template-columns: 1fr; /* detail jadi 1 kolom */
+    }
+    .header h1 {
+        font-size: 20px; /* judul lebih kecil di HP */
+    }
+    .form-cari {
+        width: 100%; /* pencarian selebar layar */
+    }
+    .form-cari input {
+        flex: 1; /* kotak cari melebar */
+    }
+}

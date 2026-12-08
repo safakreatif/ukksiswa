@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "nama": "Andi Pratama",
+        "matematika": 80,
+        "bahasa_indonesia": 90,
+        "ipa": 85
+    },
+    {
+        "id": 2,
+        "nama": "Siti Aminah",
+        "matematika": 55,
+        "bahasa_indonesia": 65,
+        "ipa": 60
+    },
+    {
+        "id": 3,
+        "nama": "Budi Santoso",
+        "matematika": 70,
+        "bahasa_indonesia": 70,
+        "ipa": 70
+    },
+    {
+        "id": 4,
+        "nama": "Safa Aisyah Rahmadhani",
+        "matematika": 65,
+        "bahasa_indonesia": 98,
+        "ipa": 89
+    },
+    {
+        "id": 5,
+        "nama": "Aisyah Rahmadhani",
+        "matematika": 60,
+        "bahasa_indonesia": 58,
+        "ipa": 86
+    },
+    {
+        "id": 6,
+        "nama": "Lala",
+        "matematika": 90,
+        "bahasa_indonesia": 75,
+        "ipa": 69
+    }
+]
